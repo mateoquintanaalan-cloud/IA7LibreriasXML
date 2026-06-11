@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cataleg idLlibreria="LC001" nomLlibreria="Llibreria Central"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="catalog.xsd">
+
+    <llibre id="L001">
+        <titol>El joc de l'àngel</titol>
+        <autor>Carlos Ruiz Zafón</autor>
+        <isbn>9788408081182</isbn>
+        <any>2008</any>
+        <editorial>Planeta</editorial>
+        <preu>19.95</preu>
+    </llibre>
+
+    <llibre id="L002">
+        <titol>La plaça del Diamant</titol>
+        <autor>Mercè Rodoreda</autor>
+        <isbn>9788473290014</isbn>
+        <any>1962</any>
+        <editorial>Club Editor</editorial>
+        <preu>14.50</preu>
+    </llibre>
+
+    <llibre id="L003">
+        <titol>1984</titol>
+        <autor>George Orwell</autor>
+        <isbn>9788499890944</isbn>
+        <any>1949</any>
+        <preu>12.90</preu>
+    </llibre>
+
+</cataleg>

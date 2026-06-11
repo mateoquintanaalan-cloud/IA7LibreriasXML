@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="cataleg">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="llibre" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="titol" type="xs:string"/>
+                            <xs:element name="autor" type="xs:string"/>
+                            <xs:element name="isbn" type="isbnType"/>
+                            <xs:element name="any" type="anyType"/>
+                            <xs:element name="editorial" type="xs:string" minOccurs="0"/>
+                            <xs:element name="preu" type="preuType" minOccurs="0"/>
+                        </xs:sequence>
+                        <xs:attribute name="id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+            <xs:attribute name="idLlibreria" type="xs:string" use="required"/>
+            <xs:attribute name="nomLlibreria" type="xs:string" use="required"/>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:simpleType name="isbnType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[0-9]{13}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="anyType">
+        <xs:restriction base="xs:integer">
+            <xs:minInclusive value="1450"/>
+            <xs:maxInclusive value="2026"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="preuType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0"/>
+            <xs:fractionDigits value="2"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>

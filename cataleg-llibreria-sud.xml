@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cataleg idLlibreria="LS003" nomLlibreria="Llibreria Sud"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="catalog.xsd">
+
+    <llibre id="S001">
+        <titol>Cien años de soledad</titol>
+        <autor>Gabriel García Márquez</autor>
+        <isbn>9780307474728</isbn>
+        <any>1967</any>
+        <editorial>Sudamericana</editorial>
+        <preu>15.99</preu>
+    </llibre>
+
+    <llibre id="S002">
+        <titol>Don Quijote de la Mancha</titol>
+        <autor>Miguel de Cervantes</autor>
+        <isbn>9788420412146</isbn>
+        <any>1605</any>
+        <editorial>Alfaguara</editorial>
+        <preu>18.50</preu>
+    </llibre>
+
+    <llibre id="S003">
+        <titol>La sombra del viento</titol>
+        <autor>Carlos Ruiz Zafón</autor>
+        <isbn>9788408172170</isbn>
+        <any>2001</any>
+        <editorial>Planeta</editorial>
+        <preu>13.95</preu>
+    </llibre>
+
+</cataleg>

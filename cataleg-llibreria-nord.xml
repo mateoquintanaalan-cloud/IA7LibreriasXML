@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cataleg idLlibreria="LN002" nomLlibreria="Llibreria Nord"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="catalog.xsd">
+
+    <llibre id="N001">
+        <titol>Dune</titol>
+        <autor>Frank Herbert</autor>
+        <isbn>9780441172719</isbn>
+        <any>1965</any>
+        <editorial>Chilton Books</editorial>
+        <preu>16.75</preu>
+    </llibre>
+
+    <llibre id="N002">
+        <titol>Fahrenheit 451</titol>
+        <autor>Ray Bradbury</autor>
+        <isbn>9781451673319</isbn>
+        <any>1953</any>
+        <editorial>Simon and Schuster</editorial>
+        <preu>11.20</preu>
+    </llibre>
+
+    <llibre id="N003">
+        <titol>El senyor dels anells</titol>
+        <autor>J. R. R. Tolkien</autor>
+        <isbn>9780261103252</isbn>
+        <any>1954</any>
+        <preu>25.00</preu>
+    </llibre>
+
+</cataleg>
